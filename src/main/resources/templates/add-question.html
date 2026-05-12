@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <title>Add Question</title>
+
+    <link rel="stylesheet"
+          th:href="@{/css/style.css}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Add Question</h1>
+
+    <form action="/questions/save-question"
+          method="post">
+
+        <input type="text"
+               name="title"
+               placeholder="Question Title"
+               required>
+
+        <input type="text"
+               name="topic"
+               placeholder="Topic"
+               required>
+
+        <select name="difficulty" required>
+
+            <option value="">
+                Select Difficulty
+            </option>
+
+            <option value="EASY">
+                EASY
+            </option>
+
+            <option value="MEDIUM">
+                MEDIUM
+            </option>
+
+            <option value="HARD">
+                HARD
+            </option>
+
+        </select>
+
+        <input type="text"
+               name="platform"
+               placeholder="Platform"
+               required>
+
+        <select name="status" required>
+
+            <option value="">
+                Select Status
+            </option>
+
+            <option value="SOLVED">
+                SOLVED
+            </option>
+
+            <option value="UNSOLVED">
+                UNSOLVED
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Save Question
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
